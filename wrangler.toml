@@ -1,0 +1,3 @@
+name = "ice-lab-admin-auth"
+main = "src/index.js"
+compatibility_date = "2023-03-24"
